@@ -322,20 +322,13 @@ Screenshots will be added after final UI completion.
 
 ## 🔗 Live Demo
 
-Live demo will be added after deployment.
+Live demo added here you should test
 
 Example:
 
 ```bash
 https://your-project-name.vercel.app
 ```
-
-or
-
-```bash
-https://your-project-name.netlify.app
-```
-
 ---
 
 ## 👨‍💻 Author
