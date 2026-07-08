@@ -321,21 +321,13 @@ Screenshots will be added after final UI completion.
 ---
 
 ## 🔗 Live Demo
-
-Live demo added here you should test
-
-Example:
-
-```bash
-https://your-project-name.vercel.app
-```
----
+https://idyllic-speculoos-ce53ab.netlify.app/
 
 ## 👨‍💻 Author
 
 **Gulam Rasool**
 
-Full Stack Web Developer and Machine Learning Learner.
+Full Stack Web Developer and Machine Learning .
 
 ---
 
